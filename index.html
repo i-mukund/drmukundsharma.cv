@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Mukund Sharma | Orthopaedic Surgeon</title>
+<meta name="description" content="Dr. Mukund Sharma, Orthopaedic Surgeon. MS Orthopaedics, DNB Orthopaedics. Joint replacement and reconstruction, robotic and conventional knee and hip replacement, arthroscopy and sports medicine.">
+<meta property="og:title" content="Dr. Mukund Sharma | Orthopaedic Surgeon">
+<meta property="og:description" content="Joint replacement and reconstruction, arthroscopy and sports medicine, complex trauma.">
+<meta property="og:image" content="img/portrait.jpg">
+<meta name="theme-color" content="#fbfbfd">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#fbfbfd;--alt:#f5f5f7;--card:#fff;--ink:#1d1d1f;--text:#424245;--muted:#6e6e73;--line:#d2d2d7;
+  --blue:#0071e3;--blue-h:#0077ed;--link:#0066cc;
+  --grad:linear-gradient(90deg,#0a84ff,#5e5ce6 55%,#bf5af2);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,"Segoe UI",Roboto,sans-serif;
+  --r:28px;--ease:cubic-bezier(.25,.1,.25,1);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.47 var(--font);letter-spacing:-.022em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;display:block}
+.wrap{max-width:1024px;margin:0 auto;padding:0 22px}
+.wide-wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:50;height:52px;background:rgba(251,251,253,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:100%;gap:16px}
+.brand{font-size:21px;font-weight:600;color:var(--ink);letter-spacing:-.02em}
+.brand:hover{text-decoration:none}
+.links{display:flex;gap:26px;align-items:center}
+.links a{color:var(--ink);opacity:.8;font-size:12.5px;letter-spacing:-.01em}
+.links a:hover{opacity:1;text-decoration:none}
+.links a.btn-s{opacity:1;background:var(--blue);color:#fff;padding:4px 12px;border-radius:980px}
+.links a.btn-s:hover{background:var(--blue-h)}
+#menu{display:none;background:none;border:0;color:var(--ink);font:500 15px var(--font);min-height:44px;padding:0 4px}
+@media(max-width:833px){
+  #menu{display:block}
+  .links{position:fixed;top:52px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:rgba(251,251,253,.97);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:8px 28px 22px;border-bottom:1px solid rgba(0,0,0,.08);transform:translateY(-8px);opacity:0;pointer-events:none;transition:.3s var(--ease)}
+  .links.open{transform:none;opacity:1;pointer-events:auto}
+  .links a{font-size:24px;font-weight:600;padding:10px 0;opacity:1;width:100%}
+  .links a.btn-s{background:none;color:var(--blue);padding:10px 0}
+}
+
+/* hero */
+.hero{text-align:center;padding:96px 0 0;background:var(--bg)}
+.eyebrow{font-size:21px;font-weight:600;color:var(--muted);margin:0 0 10px;letter-spacing:.004em}
+h1{font-size:clamp(48px,8.6vw,96px);line-height:1.04;font-weight:700;letter-spacing:-.045em;color:var(--ink);margin:0}
+h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tagline{font-size:clamp(21px,2.6vw,28px);line-height:1.2;font-weight:500;color:var(--ink);margin:18px 0 0;letter-spacing:-.015em}
+.ctas{display:flex;justify-content:center;flex-wrap:wrap;gap:14px 22px;margin:30px 0 0}
+.pill-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:980px;background:var(--blue);color:#fff;font-size:17px}
+.pill-btn:hover{background:var(--blue-h);text-decoration:none}
+.text-link{display:inline-flex;align-items:center;min-height:44px;font-size:17px;color:var(--link)}
+.text-link::after{content:"\203A";margin-left:6px;font-size:22px;line-height:1;transform:translateY(-1px)}
+.up{opacity:0;transform:translateY(24px);animation:up 1s var(--ease) forwards}
+.up.d1{animation-delay:.12s}.up.d2{animation-delay:.24s}.up.d3{animation-delay:.36s}.up.d4{animation-delay:.5s}
+@keyframes up{to{opacity:1;transform:none}}
+
+.hero-stage{margin:64px auto 0;max-width:1180px;padding:0 22px}
+.stage{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:0;background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.03),0 24px 60px -30px rgba(0,0,0,.25);text-align:left}
+.stage figure{margin:0;position:relative;background:#e8e8ed;min-height:420px}
+.stage figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform:scale(1.06);transition:transform 1.6s var(--ease)}
+.stage.in figure img{transform:scale(1)}
+.stage .about{padding:52px 52px 48px;display:flex;flex-direction:column;justify-content:center}
+.stage .about .kicker{margin-bottom:12px}
+.stage .about p.lead{font-size:21px;line-height:1.38;color:var(--ink);margin:0;font-weight:500;letter-spacing:-.018em}
+.stage .about p.sub{margin:18px 0 0;color:var(--muted);font-size:15px}
+
+/* credentials */
+.creds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-radius:22px;overflow:hidden;margin:20px 0 0;border:1px solid var(--line)}
+.creds div{background:var(--card);padding:24px 24px 22px}
+.creds b{display:block;font-size:19px;line-height:1.2;font-weight:600;color:var(--ink);letter-spacing:-.02em}
+.creds span{display:block;font-size:14px;line-height:1.4;color:var(--text);margin-top:6px}
+.creds em{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+
+/* sections */
+section{padding:110px 0}
+section.alt{background:var(--alt)}
+section.dark{background:#000;color:#a1a1a6}
+.head{margin-bottom:48px;max-width:760px}
+.head.center{margin-left:auto;margin-right:auto;text-align:center}
+.kicker{font-size:17px;font-weight:600;color:var(--muted);margin:0 0 6px;letter-spacing:-.01em}
+h2{font-size:clamp(36px,5.4vw,56px);line-height:1.07;font-weight:700;letter-spacing:-.035em;color:var(--ink);margin:0}
+section.dark h2{color:#f5f5f7}
+.head p{margin:18px 0 0;font-size:19px;line-height:1.42;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* highlights (dark bento) */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.tile{background:#161617;border-radius:var(--r);padding:34px 32px 32px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
+.tile.s2{grid-column:span 2}.tile.s3{grid-column:span 3}.tile.s4{grid-column:span 4}
+.tile .big{font-size:clamp(48px,6vw,72px);line-height:1;font-weight:700;letter-spacing:-.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tile .t{font-size:24px;line-height:1.17;font-weight:600;color:#f5f5f7;letter-spacing:-.02em;margin:0}
+.tile p{margin:10px 0 0;font-size:15px;line-height:1.45;color:#a1a1a6}
+.tile .lbl{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#86868b}
+
+/* recent */
+.recent{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.recent li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;background:var(--card);border-radius:22px;padding:26px 30px}
+.recent time{font-size:14px;font-weight:600;color:var(--muted);padding-top:4px}
+.recent b{display:block;font-size:21px;line-height:1.24;font-weight:600;color:var(--ink);letter-spacing:-.02em;margin-bottom:6px}
+.recent p{margin:0;font-size:15.5px;color:var(--text)}
+
+/* explore tiles */
+.index{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.index a{display:flex;flex-direction:column;height:100%;background:var(--card);border-radius:22px;overflow:hidden;color:inherit;box-shadow:0 1px 2px rgba(0,0,0,.04);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.index a:hover{text-decoration:none;transform:scale(1.015);box-shadow:0 20px 40px -24px rgba(0,0,0,.35)}
+.index .th{height:150px;background:var(--alt);overflow:hidden}
+.index .th img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.index .th.icon{display:grid;place-items:center;background:linear-gradient(160deg,#f5f5f7,#e8e8ed)}
+.index .th.icon svg{width:46px;height:46px;stroke:var(--ink);fill:none;stroke-width:1.4}
+.index .body{padding:20px 22px 22px;flex:1;display:flex;flex-direction:column}
+.index .n{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.04em}
+.index b{font-size:21px;font-weight:600;color:var(--ink);letter-spacing:-.02em;margin-top:4px}
+.index p{margin:6px 0 0;font-size:14.5px;line-height:1.43;color:var(--muted);flex:1}
+.index .ar{margin-top:12px;font-size:15px;color:var(--link)}
+.index .ar::after{content:" \203A"}
+
+/* focus */
+.focus3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ftile{background:var(--card);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.ftile figure{margin:0;aspect-ratio:4/5;overflow:hidden;background:#e8e8ed;position:relative}
+.ftile figure img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.8s var(--ease)}
+.ftile.in figure img{transform:scale(1)}
+.ftile:hover figure img{transform:scale(1.03)}
+.ftile figure figcaption{position:absolute;right:12px;bottom:10px;font-size:10.5px;line-height:1.3;color:rgba(255,255,255,.85);background:rgba(0,0,0,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:3px 8px;border-radius:980px;max-width:calc(100% - 24px)}
+.ftile .body{padding:26px 28px 30px}
+.ftile .n{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.04em}
+.ftile h3{font-size:24px;line-height:1.17;font-weight:600;color:var(--ink);letter-spacing:-.022em;margin:6px 0 10px}
+.ftile p{margin:0;font-size:15.5px;line-height:1.47;color:var(--text)}
+.ftile p + p{margin-top:8px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:18px}
+.stat{background:var(--card);border-radius:22px;padding:28px 26px}
+.stat b{display:block;font-size:clamp(40px,5vw,56px);line-height:1;font-weight:700;letter-spacing:-.04em;color:var(--ink)}
+.stat span{display:block;margin-top:10px;font-size:14.5px;color:var(--muted)}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+
+/* experience */
+.timeline{position:relative;display:grid;gap:14px}
+.timeline .fill{display:none}
+.job{background:var(--card);border-radius:22px;padding:30px 32px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.job .top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:6px}
+.job h3{font-size:24px;line-height:1.2;font-weight:600;color:var(--ink);letter-spacing:-.022em;margin:0}
+.job .date{font-size:14px;font-weight:600;color:var(--muted);white-space:nowrap}
+.job .date.now{color:#fff;background:var(--blue);padding:3px 11px;border-radius:980px;font-size:13px}
+.job .org{color:var(--ink);font-weight:500;margin:0 0 14px;font-size:17px}
+.job .org span{color:var(--muted);font-weight:400}
+.job ul{margin:0;padding-left:20px}
+.job li{margin:6px 0;font-size:16px}
+.pill{display:inline-block;font-size:12.5px;font-weight:500;color:var(--ink);background:var(--alt);padding:4px 12px;border-radius:980px;margin:0 6px 12px 0}
+
+/* cards generic */
+.card{background:var(--card);border-radius:22px;padding:30px 30px 32px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.card h3{font-size:21px;line-height:1.24;font-weight:600;color:var(--ink);letter-spacing:-.02em;margin:0 0 8px}
+.card p{margin:0;font-size:15.5px;color:var(--text)}
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.edu .yr{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:12px}
+.edu ul{margin:14px 0 0;padding-left:18px;font-size:15px}
+.edu li{margin:6px 0}
+.skills{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;margin-top:18px}
+.skills .card ul{margin:0;padding-left:20px;font-size:15.5px}
+.skills .card li{margin:8px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{background:var(--alt);padding:8px 15px;border-radius:980px;color:var(--ink);font-size:14.5px}
+
+.pubs{display:grid;gap:12px}
+.pub{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--card);border-radius:22px;padding:24px 28px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.pub .n{font-size:14px;font-weight:600;color:var(--muted)}
+.pub p{margin:0;color:var(--ink);font-size:17px}
+.pub p strong{font-weight:600}
+.pub .tag{font-size:12.5px;font-weight:500;color:var(--muted);background:var(--alt);border-radius:980px;padding:5px 12px;white-space:nowrap}
+.pub.award{background:#000}
+.pub.award p{color:#f5f5f7}
+.pub.award .n{font-size:20px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pub.award .tag{background:var(--grad);color:#fff}
+
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.three .card ul{margin:0;padding-left:20px;font-size:15px}
+.three .card li{margin:8px 0}
+
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:240px;gap:18px}
+.gallery figure{margin:0;position:relative;border-radius:var(--r);overflow:hidden;background:#e8e8ed}
+.gallery figure.big{grid-column:span 2;grid-row:span 2}
+.gallery figure.wide{grid-column:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 18px;font-size:14px;font-weight:500;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6))}
+
+.langs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.lang{background:var(--card);border-radius:22px;padding:24px}
+.lang b{display:block;font-size:21px;font-weight:600;color:var(--ink)}
+.lang span{font-size:13.5px;color:var(--muted)}
+.bar{height:4px;border-radius:4px;background:var(--alt);margin-top:16px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--grad);border-radius:4px;transition:width 1.4s var(--ease)}
+.lang.in .bar i{width:var(--w)}
+section.alt .card,section.alt .job,section.alt .pub,section.alt .lang,section.alt .stat,section.alt .recent li,section.alt .index a,section.alt .ftile{background:#fff}
+section:not(.alt) .card,section:not(.alt) .job,section:not(.alt) .pub:not(.award),section:not(.alt) .lang,section:not(.alt) .recent li{background:var(--alt);box-shadow:none}
+section:not(.alt) .chips li,section:not(.alt) .pill,section:not(.alt) .pub .tag{background:#fff}
+
+footer{background:var(--alt);color:var(--muted);font-size:12.5px;line-height:1.5;padding:48px 0 34px;border-top:1px solid rgba(0,0,0,.06)}
+footer .big{font-size:clamp(32px,5vw,48px);font-weight:700;letter-spacing:-.035em;color:var(--ink);margin:0 0 6px;line-height:1.1}
+footer .big span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+footer .sub{margin:0 0 28px;font-size:14px}
+footer .credits{border-top:1px solid var(--line);padding-top:18px;margin-bottom:18px}
+footer .credits p{margin:4px 0}
+footer .cols{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
+footer .cols nav{display:flex;flex-wrap:wrap;gap:6px 0}
+footer .cols nav a{color:var(--text);padding-right:12px;margin-right:12px;border-right:1px solid var(--line)}
+footer .cols nav a:last-child{border:0}
+
+@media(max-width:1068px){
+  .stage{grid-template-columns:1fr}
+  .stage figure{min-height:0;aspect-ratio:4/5;max-height:620px}
+  .stage .about{padding:40px 34px}
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tile.s2,.tile.s3,.tile.s4{grid-column:span 1}
+  .tile.s4{grid-column:span 2}
+  .focus3,.index,.edu,.three{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats,.langs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .skills{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:200px}
+}
+@media(max-width:734px){
+  body{font-size:16px}
+  .hero{padding-top:64px}
+  .eyebrow{font-size:17px}
+  section{padding:80px 0}
+  .head p{font-size:17px}
+  .creds{grid-template-columns:1fr}
+  .bento,.focus3,.index,.edu,.three{grid-template-columns:1fr}
+  .tile.s4{grid-column:span 1}
+  .recent li{grid-template-columns:1fr;gap:6px;padding:22px 24px}
+  .job{padding:24px}
+  .pub{grid-template-columns:1fr;gap:8px;padding:22px 24px}
+  .gallery{grid-template-columns:1fr;grid-auto-rows:250px}
+  .gallery figure.big,.gallery figure.wide{grid-column:auto;grid-row:auto}
+  .stage .about p.lead{font-size:19px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .up,.reveal{opacity:1!important;transform:none!important}
+  .stage figure img,.ftile figure img{transform:none!important}
+  .lang .bar i{width:var(--w)}
+}
+</style>
+</head>
+<body>
+<nav class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Dr. Mukund Sharma</a>
+    <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+    <div class="links" id="links">
+      <a href="#focus">Focus</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Training</a>
+      <a href="#research">Research</a>
+      <a href="#academics">Academics</a>
+      <a href="#gallery">Gallery</a>
+      <a class="btn-s" href="#recent">Recently</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow up">Orthopaedic Surgeon</p>
+    <h1 class="up d1">Dr. Mukund <span>Sharma.</span></h1>
+    <p class="tagline up d2">Arthroplasty. Arthroscopy. Complex trauma.</p>
+    <div class="ctas up d3">
+      <a class="pill-btn" href="#experience">See his experience</a>
+      <a class="text-link" href="#research">Research</a>
+    </div>
+  </div>
+  <div class="hero-stage up d4">
+    <div class="stage reveal">
+      <figure><img src="img/portrait.jpg" alt="Dr. Mukund Sharma in operating theatre scrubs"></figure>
+      <div class="about">
+        <p class="kicker">Senior Resident, Orthopaedics · Amrita School of Medicine, Faridabad</p>
+        <p class="lead">Senior Resident in Orthopaedics at Amrita School of Medicine, Faridabad, working on robotic knee and hip replacement and handling lower limb trauma cases independently.</p>
+        <p class="sub">Trained in arthroplasty at Max Super Specialty Hospital (Mohali) and Metro Hospital (Faridabad), with a residency at Dr. BVP Rural Medical College and Hospital (Loni) and an arthroscopy observership at Safdarjung Hospital (New Delhi).</p>
+      </div>
+    </div>
+    <div class="creds reveal">
+      <div><b>MS Orthopaedics</b><span>Pravara Institute of Medical Sciences, Loni</span><em>2022 – 2025</em></div>
+      <div><b>DNB Orthopaedics</b><span>National Board of Examinations, Delhi</span><em>June 2025 session</em></div>
+      <div><b>Senior Resident</b><span>Dept. of Orthopaedics, Amrita School of Medicine, Faridabad</span><em>Since 10.2026</em></div>
+      <div><b>Senior Resident</b><span>Orthopaedics and Joint Reconstruction, Metro Hospital, Faridabad</span><em>04.2026 – 09.2026</em></div>
+      <div><b>Arthroplasty Fellow</b><span>Max Super Speciality Hospital, Mohali</span><em>06.2025 – 12.2025</em></div>
+      <div><b>1st prize</b><span>Paper presentation, PCOA CON 2024</span><em>2024</em></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="dark" id="highlights" style="margin-top:110px">
+  <div class="wide-wrap">
+    <div class="head center reveal"><p class="kicker" style="color:#86868b">Highlights</p><h2>The short version.</h2></div>
+    <div class="bento">
+      <div class="tile s3 reveal"><span class="lbl">PCOA CON 2024</span><div><div class="big">1st</div><p class="t">Prize for paper presentation</p></div></div>
+      <div class="tile s3 reveal"><span class="lbl">Robotic arthroplasty</span><div><p class="t">Trained in robotic knee and hip replacement, including the Stryker Mako system.</p></div></div>
+      <div class="tile s2 reveal"><span class="lbl">Publications</span><div><div class="big" data-count="3">0</div><p>Published papers</p></div></div>
+      <div class="tile s2 reveal"><span class="lbl">DNB Orthopaedics</span><div><p class="t">Passed the exit exam</p><p>June 2025 session</p></div></div>
+      <div class="tile s2 reveal"><span class="lbl">Poster, PCOA CON 2024</span><div><p class="t">ACL Repair with LET in Cases of RAMP Lesion</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="recent">
+  <div class="wrap">
+    <div class="head reveal"><p class="kicker">Latest</p><h2>Recently.</h2></div>
+    <ol class="recent">
+      <li class="reveal"><time>October 2026</time><div><b>Senior Resident at Amrita School of Medicine, Faridabad</b><p>Working on robotic total knee and hip replacement, and handling lower limb trauma cases independently.</p></div></li>
+      <li class="reveal"><time>April – September 2026</time><div><b>Senior Resident at Metro Hospital, Faridabad</b><p>Trained in conventional and robotic (Stryker Mako) knee and hip replacement by assisting in cases.</p></div></li>
+      <li class="reveal"><time>April 2026</time><div><b>Arthroscopy observership at Safdarjung Hospital</b><p>Observed ACL reconstruction, rotator cuff, Bankart's and tendon repairs at the Sports Injury Centre, New Delhi.</p></div></li>
+      <li class="reveal"><time>June 2025 session</time><div><b>Passed the DNB Orthopaedics exit exam</b><p>National Board of Examinations, Delhi.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="alt" id="focus">
+  <div class="wide-wrap">
+    <div class="head reveal"><p class="kicker">Special interest</p><h2>Where he focuses.</h2>
+      <p>Committed to fostering collaborative environments for patient care, while enhancing student learning through engaging lectures.</p></div>
+    <div class="focus3">
+      <article class="ftile reveal"><figure><img src="img/focus-arthroplasty.jpg" alt="A total knee replacement implant fitted to a bone model" loading="lazy"><figcaption>Photo: Dguendel, Wikimedia Commons, CC BY 4.0</figcaption></figure>
+        <div class="body"><span class="n">01</span><h3>Joint Replacement &amp; Reconstruction</h3><p>Primary, revision, conventional and robotic knee and hip replacement.</p></div></article>
+      <article class="ftile reveal"><figure><img src="img/focus-arthroscopy.jpg" alt="Surgeons' hands holding an arthroscope during knee arthroscopy" loading="lazy"><figcaption>Photo: Ligamentaxis, Wikimedia Commons, CC BY-SA 4.0</figcaption></figure>
+        <div class="body"><span class="n">02</span><h3>Arthroscopy and Sports Medicine</h3><p>ACL reconstruction, rotator cuff, Bankart's and tendon repairs.</p></div></article>
+      <article class="ftile reveal"><figure><img src="img/focus-trauma.jpg" alt="X-ray of a lower leg held in an Ilizarov ring fixator" loading="lazy"><figcaption>X-ray: Viapastrengo, Wikimedia Commons, CC BY-SA 3.0</figcaption></figure>
+        <div class="body"><span class="n">03</span><h3>Complex Trauma, Non-Union and Deformity Correction</h3><p>Intra and extra articular fractures, damage control orthopaedics, Masquelet, bone transport.</p><p>Ilizarov technique, bone grafting, reverse dynamization, osteotomy.</p></div></article>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><b class="grad" data-count="3">0</b><span>Publications</span></div>
+      <div class="stat reveal"><b class="grad">1st</b><span>Prize, paper presentation, PCOA CON 2024</span></div>
+      <div class="stat reveal"><b class="grad" data-count="4">0</b><span>Conferences attended</span></div>
+      <div class="stat reveal"><b class="grad" data-count="4">0</b><span>Languages</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="explore">
+  <div class="wide-wrap">
+    <div class="head reveal"><p class="kicker">On this page</p><h2>Explore his work.</h2></div>
+    <ol class="index">
+      <li class="reveal"><a href="#experience"><span class="th"><img src="img/portrait.jpg" alt=""></span><span class="body"><span class="n">01</span><b>Experience</b><p>Senior residencies at Amrita and Metro, Faridabad, an arthroplasty fellowship at Max Mohali and residency at Loni.</p><span class="ar">See experience</span></span></a></li>
+      <li class="reveal"><a href="#education"><span class="th"><img src="img/certificate.jpg" alt=""></span><span class="body"><span class="n">02</span><b>Training</b><p>MS and DNB in Orthopaedics, MBBS, skills and certification.</p><span class="ar">See training</span></span></a></li>
+      <li class="reveal"><a href="#research"><span class="th"><img src="img/podium.jpg" alt=""></span><span class="body"><span class="n">03</span><b>Research</b><p>Three publications, a first prize and a poster at PCOA CON 2024, and a dissertation on high tibial osteotomy.</p><span class="ar">See research</span></span></a></li>
+      <li class="reveal"><a href="#academics"><span class="th icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg></span><span class="body"><span class="n">04</span><b>Academics</b><p>Conferences, workshops he organised, and certification in research and ethics.</p><span class="ar">See academics</span></span></a></li>
+      <li class="reveal"><a href="#gallery"><span class="th"><img src="img/award.jpg" alt=""></span><span class="body"><span class="n">05</span><b>In pictures</b><p>On stage at PCOA CON 2024 and with his Max certificate.</p><span class="ar">See the gallery</span></span></a></li>
+      <li class="reveal"><a href="#more"><span class="th icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="5"/><path d="M12.5 12.5L20 20"/></svg></span><span class="body"><span class="n">06</span><b>Beyond the theatre</b><p>Four languages, racquet sports, sports science and music.</p><span class="ar">See more</span></span></a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="alt" id="experience">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><p class="kicker">Work history</p><h2>Experience.</h2></div>
+      <p>Proven ability to lead cross-functional teams and deliver expert surgical assistance in complex trauma, arthroplasty and arthroscopy cases.</p>
+    </div>
+    <div class="timeline" id="tl">
+      <div class="fill" id="tlfill"></div>
+
+      <article class="job latest reveal">
+        <div class="top"><h3>Senior Resident, Dept. of Orthopaedics</h3><span class="date now">10.2026 – Present</span></div>
+        <p class="org">Amrita School of Medicine <span>· Faridabad, Haryana</span></p>
+        <span class="pill">Robotic TKR</span><span class="pill">Robotic THR</span><span class="pill">Lower limb trauma</span>
+        <ul>
+          <li>Working on robotic total knee replacement (TKR) and total hip replacement (THR).</li>
+          <li>Independent cases of lower limb trauma.</li>
+        </ul>
+      </article>
+
+      <article class="job reveal">
+        <div class="top"><h3>Senior Resident, Orthopaedics and Joint Reconstruction</h3><span class="date">04.2026 – 09.2026</span></div>
+        <p class="org">Metro Hospital <span>· Faridabad, Haryana</span></p>
+        <span class="pill">Total Knee Replacement</span><span class="pill">Total Hip Replacement</span><span class="pill">Stryker Mako</span>
+        <ul>
+          <li>Trained in total knee replacement (TKR) and total hip replacement (THR), both conventional and robotic using the Stryker Mako system, by assisting in cases.</li>
+        </ul>
+      </article>
+
+      <article class="job reveal">
+        <div class="top"><h3>Clinical Observership, Arthroscopy and Sports Medicine</h3><span class="date">04.2026</span></div>
+        <p class="org">Sports Injury Centre, Safdarjung Hospital <span>· Delhi</span></p>
+        <ul>
+          <li>Completed clinical observership at the Sports Injury Centre, Safdarjung Hospital (New Delhi)</li>
+          <li>Observed advanced arthroscopic procedures including ACL reconstruction, rotator cuff repair, Bankart's and Hill Sach's lesion repairs, biceps and triceps tendon repair, Achilles tendon repair, tendon transfers for rotator cuff, revision arthroscopic surgeries of knee and shoulder, ATFL repair and exposure to arthroscopy of elbow, hip and ankle joint</li>
+          <li>Participated in perioperative case discussions and developed understanding of surgical decision-making, patient selection, and rehabilitation protocols in sports injuries.</li>
+        </ul>
+      </article>
+
+      <article class="job reveal">
+        <div class="top"><h3>Arthroplasty Fellow</h3><span class="date">06.2025 – 12.2025</span></div>
+        <p class="org">Max Super Speciality Hospital <span>· Mohali, Punjab</span></p>
+        <ul>
+          <li>Gained extensive experience in primary, revision, conventional, and robotic total knee, partial (unicondylar) knee and hip replacement cases</li>
+          <li>Excelled in preoperative biomechanical planning, intraoperative surgical execution and post operative care for UKR, TKR and THR cases</li>
+          <li>Assisted in complex trauma cases, including techniques like Masquelet, bone transport, RIA graft harvest, periprosthetic fractures and complex intra articular reconstructions</li>
+        </ul>
+      </article>
+
+      <article class="job reveal">
+        <div class="top"><h3>Junior Resident, Dept. of Orthopaedics</h3><span class="date">04.2022 – 01.2025</span></div>
+        <p class="org">Dr. BVP Rural Medical College, PMT <span>· Loni, Maharashtra</span></p>
+        <ul>
+          <li>Discussed histories and current symptoms or complaints with every patient.</li>
+          <li>Directed medical students and interns by involving in patient care planning.</li>
+          <li>Oversaw team of healthcare staff and residents to keep operations and workflow in compliance with regulatory and care standards.</li>
+          <li>Consulted on outside cases with generalists and specialists needing specific expertise.</li>
+          <li>Worked with cross-functional teams such as general surgery and plastic surgery to achieve patient specific goals.</li>
+          <li>Demonstrated strong problem-solving skills, resolving issues efficiently and effectively.</li>
+          <li>Operated a variety of orthopaedic machinery and tools safely and efficiently.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="head reveal"><div><p class="kicker">Education</p><h2>Training.</h2></div></div>
+    <div class="edu">
+      <article class="card reveal"><span class="yr">06.2025 – 11.2025</span><h3>DNB from Orthopaedics</h3><p>National Board of Examinations, Delhi</p>
+        <ul><li>Passed DNB Orthopedics exit exam of session June 2025</li></ul></article>
+      <article class="card reveal"><span class="yr">2022 – 2025</span><h3>MS Orthopaedics</h3><p>Pravara Institute of Medical Sciences, Loni, Maharashtra</p>
+        <ul><li>3 years of rigorous surgical and medical training in specific Orthopedic care</li><li>Member of the Medical Students Association of India</li><li>Professional Development Courses: AHA Certified Basic and Advanced Cardiac Life support provider (Dec 2021); BLS and ACLS provider certified by the Dept. of Anesthesiology and Critical Care, DBVPRMC, PIMS (DU), Loni (Jul 2024)</li></ul></article>
+      <article class="card reveal"><span class="yr">01-2020</span><h3>MBBS</h3><p>Punjab Institute of Medical Sciences, Jalandhar, Punjab</p>
+        <ul><li>12 months of rotatory internship in various clinical and preclinical departments at Government Multi Specialty Hospital, sector 16, Chandigarh (Jan 2021)</li><li>Delegate of SCORA (Sexual and Reproductive Health and Rights) in 4th National General Assembly of MSAI at SGT University, Delhi (Apr 2017)</li><li>Organized and conducted Blood Donation Drive as member of MSAI at Rotary Club Chandigarh (Oct 2016)</li><li>Organized and conducted Awareness Campaign on Tobacco Deaddiction as member of MSAI (Jun 2016)</li></ul></article>
+    </div>
+
+    <div class="skills" style="margin-top:18px">
+      <article class="card reveal"><h3 style="margin-bottom:12px">Skills</h3>
+        <ul>
+          <li>Surgical skill as lead and as assist</li>
+          <li>Case expertise : Complex trauma cases, including intraarticular and extraarticular variants, Damage control orthopaedics, Amputations, Ilizarov technique, Bone grafting, Hemiarthroplasty, partial knee replacement, and total knee and hip replacement</li>
+          <li>Observed: Arthroscopic ACL reconstruction and Rotator cuff repair surgeries</li>
+          <li>Teaching - lectures on Orthopaedic academic topics for undergraduate and post graduate students</li>
+          <li>Patient specific planning</li>
+          <li>Regulatory compliance according to NMC and Hospital rules</li>
+        </ul></article>
+      <article class="card reveal"><h3 style="margin-bottom:16px">Working style</h3>
+        <ul class="chips"><li>Team collaboration</li><li>Team leadership</li><li>Ethics and confidentiality</li><li>Multidisciplinary collaboration</li><li>Bedside manner</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="research">
+  <div class="wrap">
+    <div class="head reveal"><div><p class="kicker">Publications and presentations</p><h2>Research.</h2></div>
+      <p>Dissertation: Functional Outcome of Medial Open Wedge High Tibial Osteotomy In Degenerative Disease of Knee With Varus Deformity In Rural Population</p></div>
+    <div class="pubs">
+      <div class="pub award reveal"><span class="n">★</span><p>Secured <strong>1st prize</strong> in paper presentation at <strong>PCOA CON 2024</strong>: "Functional Outcome of Medial Open Wedge High Tibial Osteotomy in Patients with Osteoarthritis of the Knee and Varus Deformity"</p><span class="tag">Presentation</span></div>
+      <div class="pub reveal"><span class="n">01</span><p>Functional outcomes of Medial Open Wedge High Tibial Osteotomy in rural Indian patients with Medial compartment Osteoarthritis and Varus Deformity: a prospective study</p><span class="tag">Publication</span></div>
+      <div class="pub reveal"><span class="n">02</span><p>Incidence of Periprosthetic Joint Infection in Arthroplasty Cases in Rural OT Setup at Pravara Rural Hospital - a Retrospective Study</p><span class="tag">Publication</span></div>
+      <div class="pub reveal"><span class="n">03</span><p>Outcome of Reverse Dynamization in External Fixator Application in Compound Tibia Fractures</p><span class="tag">Publication</span></div>
+      <div class="pub reveal"><span class="n">04</span><p>Presented a poster on the significance of "ACL Repair with LET in Cases of RAMP Lesion" at PCOA CON 2024</p><span class="tag">Poster</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="academics">
+  <div class="wrap">
+    <div class="head reveal"><div><p class="kicker">Academics</p><h2>Conferences, workshops and certification</h2></div></div>
+    <div class="three">
+      <article class="card reveal"><h3 style="margin-bottom:10px">Conferences</h3><ul><li>PCOA CON 2024</li><li>Hand Surgery CME, Nashik Orthopaedic Association (2024)</li><li>Pune Paediatric Orthopaedic Course (2023)</li><li>Infection Control, Nashik Orthopaedic Association (2022)</li></ul></article>
+      <article class="card reveal"><h3 style="margin-bottom:10px">Workshops</h3><ul><li>Organized and conducted Hands-on Saw-bone Trauma and Arthroplasty Workshop at DBVPRMC, PIMS (DU), Loni (Apr 2025)</li><li>Member of Organizing committee of MASTCON 62nd Annual Conference, Shirdi (Nov 2022)</li></ul></article>
+      <article class="card reveal"><h3 style="margin-bottom:10px">Certification</h3><ul><li>ICMR Basic Course in Biomedical Research</li><li>PIMS DU Directorate of Research Methodology</li><li>PIMS DU Ethics in Medical Practice and Research</li><li>AHA and DBVPRMC Certified BLS and ACLS Provider</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="gallery">
+  <div class="wrap">
+    <div class="head reveal"><div><p class="kicker">In pictures</p><h2>Gallery.</h2></div></div>
+    <div class="gallery">
+      <figure class="big reveal"><img src="img/award.jpg" alt="Dr. Mukund Sharma receiving the 1st prize trophy on stage at PCOA CON 2024" style="object-position:50% 30%"><figcaption>Receiving the 1st prize for paper presentation, PCOA CON 2024</figcaption></figure>
+      <figure class="wide reveal"><img src="img/podium.jpg" alt="Dr. Mukund Sharma presenting at the podium at PCOA CON 2024" style="object-position:50% 25%"><figcaption>Presenting at PCOA CON 2024</figcaption></figure>
+      <figure class="wide reveal"><img src="img/certificate.jpg" alt="Dr. Mukund Sharma holding a Max Super Speciality Hospital certificate with two senior colleagues" style="object-position:50% 35%"><figcaption>Certificate from Max Super Speciality Hospital, January 2026</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="more">
+  <div class="wrap">
+    <div class="head reveal"><div><p class="kicker">Beyond the theatre</p><h2>Languages and hobbies</h2></div></div>
+    <div class="langs">
+      <div class="lang reveal"><b>Hindi</b><span>Native language</span><div class="bar"><i style="--w:100%"></i></div></div>
+      <div class="lang reveal"><b>English</b><span>Proficient (C2)</span><div class="bar"><i style="--w:95%"></i></div></div>
+      <div class="lang reveal"><b>Punjabi</b><span>Proficient (C2)</span><div class="bar"><i style="--w:95%"></i></div></div>
+      <div class="lang reveal"><b>Marathi</b><span>Elementary (A2)</span><div class="bar"><i style="--w:35%"></i></div></div>
+    </div>
+    <div class="three" style="margin-top:18px">
+      <article class="card reveal"><h3 style="margin-bottom:8px">Racquet sports</h3><p>Avid Racquet Sports Player, including Badminton, Table Tennis, Lawn Tennis, Pickleball and Padel.</p></article>
+      <article class="card reveal"><h3 style="margin-bottom:8px">Sports science</h3><p>Keen interest in Sports Science, Endocrinology, Kinesiology &amp; Biomechanics, Strength Training and Nutrition.</p></article>
+      <article class="card reveal"><h3 style="margin-bottom:8px">Music</h3><p>Guitarist and Singer, with a knack for learning musical instruments.</p></article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big">Dr. Mukund <span>Sharma</span></p>
+    <p class="sub">MS Orthopaedics · DNB Orthopaedics · Senior Resident, Dept. of Orthopaedics, Amrita School of Medicine, Faridabad</p>
+    <div class="credits">
+      <p>Focus-area images are from Wikimedia Commons and are not photos of Dr. Sharma's own work. Each was cropped and toned for this site.</p>
+      <p>Knee replacement implant: "Dresden, Deutsches Hygiene-Museum, Endoprothesen" by Dguendel, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>. Knee arthroscopy: "Kniegelenksarthroskopie" by Ligamentaxis, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a>. Ilizarov fixator X-ray: "Ilizarov11" by Viapastrengo, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener" target="_blank">CC BY-SA 3.0</a>. The cropped and toned versions on this site are shared under the same licences.</p>
+    </div>
+    <div class="cols">
+      <nav><a href="#experience">Experience</a><a href="#education">Training</a><a href="#research">Research</a><a href="#academics">Academics</a><a href="#gallery">Gallery</a><a href="#more">Beyond</a></nav>
+      <div>© 2026 Dr. Mukund Sharma · drmukundsharma.cv</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  const menu=document.getElementById('menu'),links=document.getElementById('links');
+  menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o);menu.textContent=o?'Close':'Menu'});
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='Menu'}));
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const count=el=>{const t=+el.dataset.count;if(reduce){el.textContent=t;return}let s=null;const step=ts=>{if(s===null)s=ts;const p=Math.min((ts-s)/1200,1);el.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;const sib=[...el.parentElement.children].filter(c=>c.classList.contains('reveal'));el.style.transitionDelay=(Math.min(5,Math.max(0,sib.indexOf(el)))*90)+'ms';el.classList.add('in');if(el.dataset.count)count(el);el.querySelectorAll('[data-count]').forEach(count);io.unobserve(el)})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
